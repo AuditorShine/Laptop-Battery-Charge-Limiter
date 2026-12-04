@@ -23,4 +23,4 @@
 ## Download & Releases
 
 You can download the latest version of the tool and view release notes on the [Releases Page](../../releases).
-                              
+                               
